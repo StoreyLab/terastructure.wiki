@@ -12,6 +12,7 @@ Required options:
 - `-l <L>`: number of locations
 - `-k <K>`: number of populations
 
+Other options:
 - `-help`: usage
 - `-label`: descriptive tag for the output directory
 - `-file-suffix`: save files with the corresponding iteration as suffix
