@@ -12,6 +12,7 @@ Primary options:
 - `-l <L>`: number of locations
 - `-k <K>`: number of populations
 - `-rfreq <val>`: checks for convergence and logs output every <val> iterations
+- `-nthreads <val>`: use <val> threads
 
 Other options:
 - `-help`: usage
