@@ -1,4 +1,4 @@
-Welcome to the `terastructure` wiki!
+Welcome to the `terastructure` "wiki"!
 
 Resources:
 
