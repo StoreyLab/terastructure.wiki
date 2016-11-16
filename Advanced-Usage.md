@@ -1,7 +1,7 @@
 Topics:
 
 - [Convergence of algorithm](https://github.com/StoreyLab/terastructure/wiki/Advanced-Usage#convergence-of-algorithm)
-- Choosing K
+- [Choosing K](https://github.com/StoreyLab/terastructure/wiki/Advanced-Usage#choosing-k)
 - Validation set options
 
 # Convergence of algorithm
