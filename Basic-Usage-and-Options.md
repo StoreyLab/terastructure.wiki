@@ -1,6 +1,6 @@
 Topics:
 
-- Command line options
+- [Command line options](https://github.com/StoreyLab/terastructure/wiki/Basic-Usage-and-Options#command-line-options)
 - File formats supported
 - Output
 
