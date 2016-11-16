@@ -12,4 +12,8 @@ We suggest setting the `-rfreq` option to a value somewhere in the range of 5% t
 
 # Choosing K
 
+We run the algorithm over a range of K with multiple reps for each value of K. Then, we extract the final validation likelihood for each run. Averaging over all reps, we choose the value of K where the validation likelihood plateaus.
+
 # Validation set options
+
+TBA
