@@ -3,7 +3,7 @@ The following software is required to install `terastructure`:
 - GNU Scientific Library (GSL) with support for GSL BLAS: https://www.gnu.org/software/gsl/
 - POSIX Threads (pthread): https://computing.llnl.gov/tutorials/pthreads/
 
-Currently `terastructure` runs smoothest on UNIX systems. See Mac installation section for additional details.
+Currently `terastructure` runs smoothest on UNIX systems. See [Mac installation](https://github.com/StoreyLab/terastructure/wiki/Installation#mac-installation) for additional details.
 
 You can clone the `terastructure` source code using the following command: `git clone https://github.com/StoreyLab/terastructure`.
 
@@ -20,3 +20,5 @@ By default, the binary `terastructure` will be installed in /usr/local/bin unles
 ## Mac installation
 
 We have a branch `macinstall` (https://github.com/StoreyLab/terastructure/tree/macinstall) where some modifications have been made that will allow `terastructure` to compile on Macs.
+
+To install GSL, we recommend you use brew. It's as simple as `brew install gsl`. Depending on your system, you may need to specify where the GSL library was installed to at the configure step, e.g. `./configure LDFLAGS="-L/usr/local/lib" CPPFLAGS="-I/usr/local/include"` or other locations as appropriate.
