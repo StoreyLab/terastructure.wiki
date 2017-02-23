@@ -23,12 +23,19 @@ We have a branch `macinstall` (https://github.com/StoreyLab/terastructure/tree/m
 
 To install GSL, we recommend you use brew. It's as simple as `brew install gsl`. Depending on your system, you may need to specify where the GSL library was installed to at the configure step, e.g. `./configure LDFLAGS="-L/usr/local/lib" CPPFLAGS="-I/usr/local/include"` or other locations as appropriate.
 
-For those not using brew...
+gsl and gsl-devel, brew-free installation:
 ```
+#gsl
 wget http://gnu.mirror.vexxhost.com/gsl/gsl-latest.tar.gz
 tar -zxvf gsl-latest.tar.gz
 cd gsl-2.3 #change based on the latest version downloaded
 ./configure
+make
+sudo make install
+#gsl-devel
+git clone git://git.savannah.gnu.org/gsl.git
+./autogen.sh
+./configure --enable-maintainer-mode
 make
 sudo make install
 ```
