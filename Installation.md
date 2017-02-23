@@ -22,3 +22,13 @@ By default, the binary `terastructure` will be installed in /usr/local/bin unles
 We have a branch `macinstall` (https://github.com/StoreyLab/terastructure/tree/macinstall) where some modifications have been made that will allow `terastructure` to compile on Macs.
 
 To install GSL, we recommend you use brew. It's as simple as `brew install gsl`. Depending on your system, you may need to specify where the GSL library was installed to at the configure step, e.g. `./configure LDFLAGS="-L/usr/local/lib" CPPFLAGS="-I/usr/local/include"` or other locations as appropriate.
+
+For those not using brew...
+```
+wget http://gnu.mirror.vexxhost.com/gsl/gsl-latest.tar.gz
+tar -zxvf gsl-latest.tar.gz
+cd gsl-2.3 #change based on the latest version downloaded
+./configure
+make
+sudo make install
+```
